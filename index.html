@@ -3,8 +3,11 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="referrer" content="no-referrer">
+  <meta name="theme-color" content="#17685f">
   <title>Central Indiana Free Essentials Directory | Asdale Dynamics, LLC</title>
-  <meta name="description" content="A source-checked Central Indiana directory of free diaper banks, period pantries, school supply closets, and baby-item resources, with privacy steps and a printable pickup checklist.">
+  <meta name="description" content="Diapers, period supplies, school supplies, and baby items around Central Indiana. A source-checked directory with privacy steps and a printable pickup checklist.">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="assets/styles.css">
   <script src="assets/app.js" defer></script>
 </head>
@@ -22,7 +25,7 @@
         <a href="guides/discreet-contact.html">Privacy</a>
         <a href="resources.md">Markdown</a>
       </nav>
-      <button class="quick-exit" type="button" data-quick-exit>Quick exit</button>
+      <a class="quick-exit" data-quick-exit href="https://www.google.com/search?q=local+weather" aria-label="Quick exit: replace this page with a weather search">Quick exit</a>
     </div>
   </header>
   
@@ -65,14 +68,15 @@
             <span>Search</span>
             <input id="resource-search" type="search" placeholder="Name, area, or need" autocomplete="off">
           </label>
-          <div class="filters" aria-label="Filter by need">
-            <button class="filter is-active" type="button" data-filter="all" aria-pressed="true">All <span>14</span></button>
-<button class="filter" type="button" data-filter="diapers" aria-pressed="false">Diapers <span>7</span></button>
-<button class="filter" type="button" data-filter="period-supplies" aria-pressed="false">Period supplies <span>3</span></button>
-<button class="filter" type="button" data-filter="school-supplies" aria-pressed="false">School supplies <span>3</span></button>
-<button class="filter" type="button" data-filter="baby-items" aria-pressed="false">Baby items <span>7</span></button>
+          <div class="filters" role="group" aria-label="Filter by need">
+            <button class="filter is-active" type="button" data-filter="all" aria-controls="resource-grid" aria-pressed="true">All <span>14</span></button>
+<button class="filter" type="button" data-filter="diapers" aria-controls="resource-grid" aria-pressed="false">Diapers <span>7</span></button>
+<button class="filter" type="button" data-filter="period-supplies" aria-controls="resource-grid" aria-pressed="false">Period supplies <span>3</span></button>
+<button class="filter" type="button" data-filter="school-supplies" aria-controls="resource-grid" aria-pressed="false">School supplies <span>3</span></button>
+<button class="filter" type="button" data-filter="baby-items" aria-controls="resource-grid" aria-pressed="false">Baby items <span>7</span></button>
           </div>
         </div>
+        <noscript><p class="notice">JavaScript is off, so search and filters are unavailable. Every listing is still shown below.</p></noscript>
         <p class="result-count" id="result-count" aria-live="polite">Showing all 14 listings.</p>
         <div class="resource-grid" id="resource-grid">
           
@@ -375,13 +379,13 @@
       <p class="checked">Source checked Dec 12, 2026. This is not a live stock check.</p>
     </article>
 
-    <article class="resource-card" id="resource-lambswear" data-categories="baby-items" data-search="lambswear indianapolis area and surrounding counties central indiana baby items no fixed storefront. orders are packed for pickup at public locations shared after you order. families in the indianapolis area with children wearing preemie through 14/16 youth. no id is required, and anyone can pick up your order. two orders per year. order online anytime. pickup is by arrangement at a public location; the order form is english only. english only for the order form; email to ask whether other help is available. no id is required. you may name another person to pick up. use an email you can access safely and ask how long order information is kept. gently used shirts, pants, pajamas, coats, shoes, new underwear and socks. no diapers or home delivery. online order + public pickup">
+    <article class="resource-card" id="resource-lambswear" data-categories="baby-items" data-search="lambswear indianapolis area and surrounding counties multiple central indiana counties baby items no fixed storefront. orders are packed for pickup at public locations shared after you order. families in the indianapolis area with children wearing preemie through 14/16 youth. no id is required, and anyone can pick up your order. two orders per year. order online anytime. pickup is by arrangement at a public location; the order form is english only. english only for the order form; email to ask whether other help is available. no id is required. you may name another person to pick up. use an email you can access safely and ask how long order information is kept. gently used shirts, pants, pajamas, coats, shoes, new underwear and socks. no diapers or home delivery. online order + public pickup">
       <div class="card-head">
         <div class="badges"><span class="badge badge-baby-items">Baby items</span></div>
         <span class="access">Online order + public pickup</span>
       </div>
       <h3>Lambswear</h3>
-      <p class="region">Indianapolis area and surrounding counties <span aria-hidden="true">/</span> Central Indiana</p>
+      <p class="region">Indianapolis area and surrounding counties <span aria-hidden="true">/</span> Multiple Central Indiana counties</p>
       <dl class="facts">
         <dt>Eligibility</dt>
         <dd>Families in the Indianapolis area with children wearing preemie through 14/16 youth. No ID is required, and anyone can pick up your order. Two orders per year.</dd>
@@ -415,7 +419,7 @@
           
       <article class="guide-card">
         <h3><a href="guides/pickup-checklist.html">Printable pickup checklist</a></h3>
-        <p>A one-page plan for what to ask, what to bring, and how to protect your time and privacy at the door.</p>
+        <p>A printable plan for what to ask, what to bring, and how to protect your time and privacy at the door.</p>
         <a class="text-link" href="guides/pickup-checklist.html">Open guide <span aria-hidden="true">-&gt;</span></a>
       </article>
       <article class="guide-card">
@@ -475,6 +479,7 @@
         <p><a href="index.html#directory">All listings</a></p>
         <p><a href="guides/pickup-checklist.html">Printable checklist</a></p>
         <p><a href="resources.md">Markdown edition</a></p>
+        <p><a href="guides/stale-link-routine.html">Maintenance routine</a></p>
       </div>
       <div>
         <p class="footer-label">Before you go</p>

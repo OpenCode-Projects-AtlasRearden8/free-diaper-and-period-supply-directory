@@ -26,7 +26,7 @@ A small, source-checked directory for the week when one essential has to wait. E
 - [Midnight Riot Pink Box](#midnight-riot-pink-box)
 - [Indy Hygiene Hub Personal Care Pantry](#indy-hygiene-hub)
 
-### School supply closets
+### School supply closets and referrals
 
 - [Central General Store Little Free Pantries](#central-general-store)
 - [Teachers' Treasures](#teachers-treasures)
@@ -260,7 +260,7 @@ A small, source-checked directory for the week when one essential has to wait. E
 ### Lambswear
 
 - **Need:** Baby items
-- **Region:** Indianapolis area and surrounding counties (Central Indiana)
+- **Region:** Indianapolis area and surrounding counties (Multiple Central Indiana counties)
 - **Where:** No fixed storefront. Orders are packed for pickup at public locations shared after you order.
 - **Email:** info@lambswear.org
 - **Access:** Online order + public pickup

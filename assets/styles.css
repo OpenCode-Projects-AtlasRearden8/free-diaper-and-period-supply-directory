@@ -161,6 +161,8 @@ nav a {
 }
 
 .quick-exit {
+  display: inline-flex;
+  align-items: center;
   border: 1px solid var(--line-strong);
   background: var(--panel);
   color: var(--ink);
@@ -169,12 +171,22 @@ nav a {
   font: inherit;
   font-size: 0.78rem;
   font-weight: 750;
+  text-decoration: none;
   cursor: pointer;
 }
 
 .quick-exit:hover {
   border-color: var(--coral);
   color: var(--coral);
+}
+
+.notice {
+  margin: 1rem 0 0;
+  padding: 0.8rem 1rem;
+  border: 1px solid var(--gold);
+  border-radius: 12px;
+  background: var(--gold-soft);
+  color: var(--ink);
 }
 
 .hero {

@@ -8,7 +8,7 @@ const data = JSON.parse(readFileSync(join(root, "data", "resources.json"), "utf8
 const categoryInfo = [
   { label: "Diapers", key: "diapers", heading: "Diaper banks and pantries" },
   { label: "Period supplies", key: "period-supplies", heading: "Period supplies" },
-  { label: "School supplies", key: "school-supplies", heading: "School supply closets" },
+  { label: "School supplies", key: "school-supplies", heading: "School supply closets and referrals" },
   { label: "Baby items", key: "baby-items", heading: "Baby-item exchanges and clothing" }
 ];
 
@@ -128,10 +128,10 @@ function renderFilterCounts() {
 function renderFilterButtons() {
   const { counts } = renderFilterCounts();
   const buttons = [
-    `<button class="filter is-active" type="button" data-filter="all" aria-pressed="true">All <span>${data.resources.length}</span></button>`,
+    `<button class="filter is-active" type="button" data-filter="all" aria-controls="resource-grid" aria-pressed="true">All <span>${data.resources.length}</span></button>`,
     ...categoryInfo.map(
       (info) =>
-        `<button class="filter" type="button" data-filter="${escapeHtml(info.key)}" aria-pressed="false">${escapeHtml(info.label)} <span>${counts.get(info.key) ?? 0}</span></button>`
+        `<button class="filter" type="button" data-filter="${escapeHtml(info.key)}" aria-controls="resource-grid" aria-pressed="false">${escapeHtml(info.label)} <span>${counts.get(info.key) ?? 0}</span></button>`
     )
   ];
   return buttons.join("\n");
@@ -142,7 +142,7 @@ function renderGuideCards() {
     {
       href: "guides/pickup-checklist.html",
       title: "Printable pickup checklist",
-      text: "A one-page plan for what to ask, what to bring, and how to protect your time and privacy at the door."
+      text: "A printable plan for what to ask, what to bring, and how to protect your time and privacy at the door."
     },
     {
       href: "guides/discreet-contact.html",
@@ -172,8 +172,11 @@ function pageShell({ title, description, body, bodyClass = "", base = "" }) {
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="referrer" content="no-referrer">
+  <meta name="theme-color" content="#17685f">
   <title>${escapeHtml(title)}</title>
   <meta name="description" content="${escapeHtml(description)}">
+  <link rel="icon" href="${base}assets/favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="${base}assets/styles.css">
   <script src="${base}assets/app.js" defer></script>
 </head>
@@ -183,7 +186,7 @@ function pageShell({ title, description, body, bodyClass = "", base = "" }) {
     <div class="wrap header-inner">
       <a class="brand" href="${base}index.html">
         <span class="brand-mark" aria-hidden="true">FE</span>
-        <span>Free Essentials Indy</span>
+        <span>${escapeHtml(data.meta.shortTitle)}</span>
       </a>
       <nav aria-label="Main">
         <a href="${base}index.html#directory">Directory</a>
@@ -191,14 +194,14 @@ function pageShell({ title, description, body, bodyClass = "", base = "" }) {
         <a href="${base}guides/discreet-contact.html">Privacy</a>
         <a href="${base}resources.md">Markdown</a>
       </nav>
-      <button class="quick-exit" type="button" data-quick-exit>Quick exit</button>
+      <a class="quick-exit" data-quick-exit href="https://www.google.com/search?q=local+weather" aria-label="Quick exit: replace this page with a weather search">Quick exit</a>
     </div>
   </header>
   ${body}
   <footer class="site-footer">
     <div class="wrap footer-grid">
       <div>
-        <p class="footer-brand">Free Essentials Indy</p>
+        <p class="footer-brand">${escapeHtml(data.meta.shortTitle)}</p>
         <p>A local-first directory from Asdale Dynamics, LLC. No accounts, no tracking, no signatures.</p>
       </div>
       <div>
@@ -206,6 +209,7 @@ function pageShell({ title, description, body, bodyClass = "", base = "" }) {
         <p><a href="${base}index.html#directory">All listings</a></p>
         <p><a href="${base}guides/pickup-checklist.html">Printable checklist</a></p>
         <p><a href="${base}resources.md">Markdown edition</a></p>
+        <p><a href="${base}guides/stale-link-routine.html">Maintenance routine</a></p>
       </div>
       <div>
         <p class="footer-label">Before you go</p>
@@ -260,10 +264,11 @@ function buildIndex() {
             <span>Search</span>
             <input id="resource-search" type="search" placeholder="Name, area, or need" autocomplete="off">
           </label>
-          <div class="filters" aria-label="Filter by need">
+          <div class="filters" role="group" aria-label="Filter by need">
             ${renderFilterButtons()}
           </div>
         </div>
+        <noscript><p class="notice">JavaScript is off, so search and filters are unavailable. Every listing is still shown below.</p></noscript>
         <p class="result-count" id="result-count" aria-live="polite">Showing all ${data.resources.length} listings.</p>
         <div class="resource-grid" id="resource-grid">
           ${cardMarkup}
@@ -322,7 +327,7 @@ function buildIndex() {
 
   return pageShell({
     title: `${data.meta.title} | Asdale Dynamics, LLC`,
-    description: "A source-checked Central Indiana directory of free diaper banks, period pantries, school supply closets, and baby-item resources, with privacy steps and a printable pickup checklist.",
+    description: `${data.meta.tagline} A source-checked directory with privacy steps and a printable pickup checklist.`,
     body
   });
 }

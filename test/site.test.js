@@ -81,6 +81,7 @@ test("resource data is complete and uses real, specific fields", () => {
     }
     if (resource.phone) assert.match(resource.phone, /\d{3}[-.]\d{3}[-.]\d{4}/);
     if (resource.email) assert.match(resource.email, /^[^@\s]+@[^@\s]+\.[^@\s]+$/);
+    if (resource.mapQuery !== undefined) assert.equal(typeof resource.mapQuery, "string", `${resource.id} mapQuery must be a string`);
     assert.ok(resource.privacy.length > 30, `${resource.id} needs a practical privacy note`);
     assert.ok(resource.languages.length > 10, `${resource.id} needs a language note`);
     assert.ok(resource.hours.length > 10, `${resource.id} needs an hours note`);
@@ -97,7 +98,31 @@ test("generated HTML and Markdown include every listing", () => {
   assert.ok(indexHtml.includes("id=\"directory\""));
   assert.ok(indexHtml.includes("id=\"resource-search\""));
   assert.ok(indexHtml.includes("data-quick-exit"));
+  assert.ok(indexHtml.includes(data.meta.shortTitle), "short title should appear in the generated page");
+  assert.ok(indexHtml.includes(data.meta.tagline), "tagline should appear in the description");
+  assert.match(indexHtml, /<meta name="referrer" content="no-referrer">/);
+  assert.match(indexHtml, /<div class="filters" role="group" aria-label="Filter by need">/);
+  assert.match(indexHtml, /<a class="quick-exit" data-quick-exit href="https:\/\/www\.google\.com\/search\?q=local\+weather"/);
+  assert.match(indexHtml, /<link rel="icon" href="assets\/favicon\.svg" type="image\/svg\+xml">/);
   assert.equal((indexHtml.match(/class="resource-card"/g) ?? []).length, data.resources.length);
+
+  const categoryKeys = {
+    "Diapers": "diapers",
+    "Period supplies": "period-supplies",
+    "School supplies": "school-supplies",
+    "Baby items": "baby-items"
+  };
+  const allCount = new RegExp(`data-filter="all"[^>]*>All <span>${data.resources.length}</span>`);
+  assert.match(indexHtml, allCount, "the All filter count should match the data");
+  for (const [label, key] of Object.entries(categoryKeys)) {
+    const count = data.resources.filter((resource) => resource.categories.includes(label)).length;
+    const filter = new RegExp(`data-filter="${key}"[^>]*>${label} <span>${count}</span>`);
+    assert.match(indexHtml, filter, `${label} filter count should match the data`);
+  }
+
+  for (const anchor of indexHtml.matchAll(/<a\b[^>]*target="_blank"[^>]*>/g)) {
+    assert.match(anchor[0], /rel="noopener noreferrer"/, "external links should isolate the opener and referrer");
+  }
 
   for (const resource of data.resources) {
     assert.ok(indexHtml.includes(`id="resource-${resource.id}"`), `missing card for ${resource.id}`);
@@ -208,5 +233,6 @@ test("directory is local-first and makes no live-stock claim", () => {
   assert.ok(indexHtml.includes("cannot promise supplies"));
   assert.ok(indexHtml.includes("Quick exit"));
   assert.ok(!indexHtml.includes("fonts.googleapis.com"));
+  assert.ok(!/<(?:script|link)[^>]+(?:src|href)="https?:\/\//.test(indexHtml), "assets must be local");
   assert.ok(!read("assets/styles.css").includes("@import"));
 });

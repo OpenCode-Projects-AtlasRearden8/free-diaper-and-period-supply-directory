@@ -22,7 +22,7 @@ If a link is dead but the program is clearly active, mark the listing as needing
 
 Do this on the same day each month, if possible. A calendar reminder is enough. The goal is to catch obvious breakage, not to rewrite the directory.
 
-1. Open the directory and sort by the oldest source-checked date. If every date is the same, start at the top and work down.
+1. Open the directory and scan the source-checked dates at the bottom of the cards. If every date is the same, start at the top and work down.
 2. Pick five listings. Five is enough. Do not try to do all of them in one sitting.
 3. Open the official source link for each listing.
 4. Check the address, hours, eligibility summary, languages, and privacy line against the listing.

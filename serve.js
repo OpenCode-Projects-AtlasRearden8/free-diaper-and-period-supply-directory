@@ -1,6 +1,6 @@
 import { createServer } from "node:http";
 import { createReadStream, existsSync, statSync } from "node:fs";
-import { extname, join, normalize, parse, resolve } from "node:path";
+import { extname, join, resolve, sep } from "node:path";
 import { fileURLToPath } from "node:url";
 
 const root = resolve(fileURLToPath(new URL(".", import.meta.url)));
@@ -15,15 +15,46 @@ const types = {
   ".png": "image/png",
   ".ico": "image/x-icon"
 };
+const securityHeaders = {
+  "Content-Security-Policy": "default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; font-src 'self'; connect-src 'none'; base-uri 'none'; form-action 'none'; frame-ancestors 'none'",
+  "Referrer-Policy": "no-referrer",
+  "X-Content-Type-Options": "nosniff",
+  "X-Frame-Options": "DENY",
+  "Permissions-Policy": "geolocation=(), camera=(), microphone=()"
+};
+
+function send(request, response, status, message, extraHeaders = {}) {
+  response.writeHead(status, {
+    ...securityHeaders,
+    "Content-Type": "text/plain; charset=utf-8",
+    ...extraHeaders
+  });
+  response.end(request.method === "HEAD" ? undefined : message);
+}
 
 const server = createServer((request, response) => {
-  const requestPath = decodeURIComponent((request.url ?? "/").split("?")[0]);
-  const safePath = normalize(requestPath).replace(/^(\.\.[/\\])+/, "");
-  let filePath = resolve(join(root, safePath));
+  const method = request.method ?? "GET";
+  if (method !== "GET" && method !== "HEAD") {
+    send(request, response, 405, "Method not allowed", { Allow: "GET, HEAD" });
+    return;
+  }
 
-  if (!filePath.startsWith(root)) {
-    response.writeHead(403, { "Content-Type": "text/plain; charset=utf-8" });
-    response.end("Forbidden");
+  let requestPath;
+  try {
+    requestPath = decodeURIComponent((request.url ?? "/").split("?")[0]);
+  } catch {
+    send(request, response, 400, "Bad request");
+    return;
+  }
+
+  if (requestPath.includes("\0")) {
+    send(request, response, 400, "Bad request");
+    return;
+  }
+
+  let filePath = resolve(root, `.${requestPath}`);
+  if (filePath !== root && !filePath.startsWith(`${root}${sep}`)) {
+    send(request, response, 403, "Forbidden");
     return;
   }
 
@@ -31,17 +62,29 @@ const server = createServer((request, response) => {
     filePath = join(filePath, "index.html");
   }
 
-  if (!existsSync(filePath)) {
-    response.writeHead(404, { "Content-Type": "text/plain; charset=utf-8" });
-    response.end("Not found");
+  if (!existsSync(filePath) || !statSync(filePath).isFile()) {
+    send(request, response, 404, "Not found");
     return;
   }
 
-  response.writeHead(200, {
-    "Content-Type": types[extname(filePath)] ?? "application/octet-stream",
-    "X-Content-Type-Options": "nosniff"
+  const stream = createReadStream(filePath);
+  stream.on("error", () => {
+    if (!response.headersSent) {
+      send(request, response, 500, "Could not read file");
+    } else {
+      response.destroy();
+    }
   });
-  createReadStream(filePath).pipe(response);
+  response.writeHead(200, {
+    ...securityHeaders,
+    "Content-Type": types[extname(filePath)] ?? "application/octet-stream"
+  });
+  if (method === "HEAD") {
+    stream.destroy();
+    response.end();
+    return;
+  }
+  stream.pipe(response);
 });
 
 server.listen(port, "127.0.0.1", () => {
