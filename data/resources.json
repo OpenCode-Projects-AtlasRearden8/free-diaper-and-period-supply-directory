@@ -1,0 +1,301 @@
+{
+  "meta": {
+    "title": "Central Indiana Free Essentials Directory",
+    "shortTitle": "Free Essentials Indy",
+    "tagline": "Diapers, period supplies, school supplies, and baby items around Central Indiana.",
+    "checked": "2026-12-12",
+    "scope": "Central Indiana, with an emphasis on Marion and Johnson counties",
+    "intro": "A small, source-checked directory for the week when one essential has to wait. Every listing names the region, eligibility, hours, languages, and privacy steps so you can plan one trip instead of five phone calls.",
+    "disclaimer": "These listings are information, not eligibility decisions. We do not run these programs, cannot promise supplies, and cannot approve anyone. Hours, stock, languages, and rules can change without notice. Call or check the linked page before you travel."
+  },
+  "resources": [
+    {
+      "id": "mary-rigg",
+      "name": "Mary Rigg Neighborhood Center",
+      "categories": [
+        "Diapers"
+      ],
+      "region": "Indianapolis west side",
+      "county": "Marion County",
+      "address": "1920 W. Morris St., Indianapolis, IN 46221",
+      "phone": "317-639-6106",
+      "email": "",
+      "url": "https://www.maryrigg.org/what-we-do/basic-needs-services/indiana-diaper-bank-partnership/",
+      "eligibility": "Families with children in diapers. Sizes newborn through 6 are listed, but no income test is published; call to confirm who can pick up.",
+      "hours": "Diaper pickup Monday-Friday, 9 a.m.-4 p.m.; the center is open 8:30 a.m.-4:30 p.m. Call first for size and stock.",
+      "languages": "English; spoken-language help is not published. Call ahead.",
+      "privacy": "Use the main number and ask for the diaper program contact. There is no online intake listed. If the lobby feels exposed, ask whether staff can meet you at the entrance.",
+      "access": "Walk-in; call first",
+      "notes": "Diapers supplied through the Indiana Diaper Bank. Sizes and quantities are limited.",
+      "lastChecked": "2026-12-12"
+    },
+    {
+      "id": "indiana-diaper-source",
+      "name": "Indiana Diaper Source",
+      "categories": [
+        "Diapers",
+        "Baby items"
+      ],
+      "region": "New Whiteland / Johnson County",
+      "county": "Johnson County",
+      "address": "6766 N. U.S. Hwy. 31, New Whiteland, IN 46184",
+      "phone": "317-641-1337",
+      "email": "",
+      "url": "https://www.indianadiapersource.org/",
+      "eligibility": "Children up to age 4. Bring a photo ID and proof of legal guardianship or custody. Distribution is drive-through.",
+      "hours": "First and third Saturday, 1-2:30 p.m. Confirm holiday changes by phone.",
+      "languages": "English; the website offers a Spanish menu. Call to ask what spoken-language help is available.",
+      "privacy": "Stay in your vehicle. Bring only the ID and guardianship proof requested, and ask staff to check documents at your car.",
+      "access": "Drive-through; ID required",
+      "notes": "Diapers, wipes, and formula while supplies last. Baby Boutique appointments are separate.",
+      "lastChecked": "2026-12-12"
+    },
+    {
+      "id": "st-lukes-diaper-pantry",
+      "name": "St. Luke's Diaper Pantry",
+      "categories": [
+        "Diapers"
+      ],
+      "region": "North Indianapolis",
+      "county": "Marion County",
+      "address": "St. Luke's North Indy, 100 W. 86th St., Indianapolis, IN 46260",
+      "phone": "317-846-3404",
+      "email": "info@stlukesumc.com",
+      "url": "https://www.stlukesumc.com/event/1756/diaper-pantry-distributions",
+      "eligibility": "Open distribution. No appointment or eligibility rules are published; call or check the event page before a first visit.",
+      "hours": "First Tuesday, 5-7 p.m.; third Saturday, 10 a.m.-noon. No appointments.",
+      "languages": "English; interpretation is not published. Call ahead.",
+      "privacy": "This is a walk-in church distribution. Ask by phone whether you can wait in your car until your turn and what contact information is recorded.",
+      "access": "Walk-in",
+      "notes": "Recurring monthly pantry. Sizes and quantities are not published.",
+      "lastChecked": "2026-12-12"
+    },
+    {
+      "id": "little-timmy",
+      "name": "The Little Timmy Project - Little Mom Shop",
+      "categories": [
+        "Diapers",
+        "Baby items"
+      ],
+      "region": "Downtown Indianapolis",
+      "county": "Marion County",
+      "address": "Cornerstone Lutheran Church, 2837 E. New York St., Indianapolis, IN 46201. Enter through the black double doors off N. Oxford St.",
+      "phone": "317-643-1955",
+      "email": "thelittletimmyproject@gmail.com",
+      "url": "https://www.littletimmy.org/little-mom-shop.html",
+      "eligibility": "Pregnant and postpartum parents and infants. Appointment required. The FAQ says no documentation is required for the shop; repeat-visit rules changed in 2026, so check the current appointment page.",
+      "hours": "Shop days are usually the first Wednesday and third Saturday of the month, but the posted appointment dates are the source of truth. Confirm the current schedule on the website.",
+      "languages": "English; the contact page invites Spanish-speaking clients to write. Ask what spoken-language help is available.",
+      "privacy": "Book online, use the black doors off Oxford, and ring the doorbell. No documentation is requested for the shop. Ask before sharing more than a first name.",
+      "access": "Appointment only",
+      "notes": "Clothing 0-3T, diapers and pull-ups, wipes, formula, baby food, maternity clothing, and some gear while supplies last. No delivery.",
+      "lastChecked": "2026-12-12"
+    },
+    {
+      "id": "marion-county-diaper-den",
+      "name": "Marion County Public Health - Diaper Den",
+      "categories": [
+        "Diapers",
+        "Period supplies"
+      ],
+      "region": "North Indianapolis",
+      "county": "Marion County",
+      "address": "3838 N. Rural St., Indianapolis, IN 46205",
+      "phone": "317-221-2000",
+      "email": "",
+      "url": "https://marionhealth.org/programs/population-health/maternal-and-child-health/indianapolis-healthy-babies-consortium/",
+      "eligibility": "Families with diapering needs. Registration through the program's QR code is required, and the page says some restrictions may apply. Ask what documents are needed before sharing them.",
+      "hours": "Health department business hours Monday-Friday, 8 a.m.-5 p.m.; pickup is scheduled through registration. No public walk-in pickup hours are published.",
+      "languages": "English; interpretation is not published. Call the main line and ask before visiting.",
+      "privacy": "Register only through the official QR code or phone number. Ask which fields are required, whether ID is needed, and who can see the record.",
+      "access": "Register first",
+      "notes": "Diapers plus sanitary napkins and tampons. Supplies are distributed directly and through partners; availability varies.",
+      "lastChecked": "2026-12-12"
+    },
+    {
+      "id": "midnight-riot-pink-box",
+      "name": "Midnight Riot Pink Box",
+      "categories": [
+        "Period supplies"
+      ],
+      "region": "Irvington, east Indianapolis",
+      "county": "Marion County",
+      "address": "Outside Irvington Vinyl & Books, 202 S. Audubon Rd., Indianapolis, IN 46219",
+      "phone": "",
+      "email": "",
+      "url": "https://mirrorindy.org/free-period-products-east-side-indianapolis-irvington-vinyl-books/",
+      "eligibility": "Open to everyone. No ID, no sign-in, no income test. Stock varies and the box is community-maintained.",
+      "hours": "Public sidewalk box, described as 24/7. Check Midnight Riot's social media for current status before making a special trip.",
+      "languages": "No staff and no intake. Product labels are in English; the box is self-serve.",
+      "privacy": "The most discreet option here: no name, no ID, no conversation. The box is outdoors and visible to passersby, so bring a bag and go at the time that feels safest.",
+      "access": "Public box; no contact",
+      "notes": "Mostly pads; unopened tampons and toiletries may be added. Launched in 2025, so confirm it is still stocked.",
+      "lastChecked": "2026-12-12"
+    },
+    {
+      "id": "indy-hygiene-hub",
+      "name": "Indy Hygiene Hub Personal Care Pantry",
+      "categories": [
+        "Period supplies",
+        "Diapers"
+      ],
+      "region": "Northwest Indianapolis",
+      "county": "Marion County",
+      "address": "9511 Angola Court, Indianapolis, IN 46268",
+      "phone": "",
+      "email": "info@indyhygienehub.org",
+      "url": "https://www.indyhygienehub.org/services/pantry",
+      "eligibility": "Pre-registration and photo ID required. One bag per household; no additional documentation is requested. Must be present to pick up.",
+      "hours": "Every third Saturday, 10 a.m.-noon, drive-through. Confirm the address and date on the website before driving.",
+      "languages": "English; email to ask about language help. No interpretation is published.",
+      "privacy": "Pre-register online, then stay in your car for the drive-through. Ask what information is kept and whether the ID is checked at the car.",
+      "access": "Drive-through; pre-register",
+      "notes": "Hygiene bag may include period products, diapers, wipes, shampoo, soap, toothpaste, and toilet paper while supplies last. The official pantry page lists 9511 Angola Court; event pages have shown other addresses, so verify.",
+      "lastChecked": "2026-12-12"
+    },
+    {
+      "id": "central-general-store",
+      "name": "Central General Store Little Free Pantries",
+      "categories": [
+        "School supplies",
+        "Baby items"
+      ],
+      "region": "Northside, east side, and west side Indianapolis",
+      "county": "Marion County",
+      "address": "Three self-serve pantries: 5151 Central Ave. (northside); Cornerstone Presbyterian Church, 2837 E. New York St. (eastside); Mary Rigg Neighborhood Center, 1920 W. Morris St. (westside)",
+      "phone": "",
+      "email": "",
+      "url": "https://www.centralgeneralstore.org/",
+      "eligibility": "Open to everyone. No sign-in, no questions asked, no income test. Stock varies daily and is donation-based.",
+      "hours": "24/7, self-serve outdoor pantries. Stock is not guaranteed and can be gone quickly.",
+      "languages": "No staff and no paperwork. Labels and any posted signs are in English.",
+      "privacy": "No name, no ID, and no conversation required. The pantry boxes are outdoors and visible; bring a bag and go when it feels safest.",
+      "access": "Public pantry; no contact",
+      "notes": "May include school supplies, baby food and supplies, hygiene items, small toys, and seasonal items. Not a guaranteed source for diapers or period products.",
+      "lastChecked": "2026-12-12",
+      "mapQuery": ""
+    },
+    {
+      "id": "teachers-treasures",
+      "name": "Teachers' Treasures",
+      "categories": [
+        "School supplies"
+      ],
+      "region": "Indianapolis / Marion County",
+      "county": "Marion County",
+      "address": "1800 E. 10th St., Indianapolis, IN 46201 (main store); satellite stores at Northwest Middle School and Washington Township",
+      "phone": "317-264-1758",
+      "email": "information@teacherstreasures.org",
+      "url": "https://www.teacherstreasures.org/teachers",
+      "eligibility": "Teachers and selected school staff at Marion County schools with 60% or more students on free or reduced-price lunch. Students do not shop directly; ask a teacher, counselor, or social worker at an eligible school.",
+      "hours": "Main store Monday-Wednesday, 2:30-5:45 p.m. by appointment; satellite schedules vary. Register and reserve a 30-minute shopping slot.",
+      "languages": "English; ask about interpretation when registering.",
+      "privacy": "Use the teacher registration system and appointment calendar. A student does not need to be named to receive supplies; ask the school social worker or counselor to route the request.",
+      "access": "Teacher appointment",
+      "notes": "Free classroom supplies, hygiene items, and books. One appointment per month per registered teacher; quantity limits apply.",
+      "lastChecked": "2026-12-12",
+      "mapQuery": "1800 E. 10th St., Indianapolis, IN 46201"
+    },
+    {
+      "id": "listen-to-our-future",
+      "name": "Listen to Our Future Resource Library",
+      "categories": [
+        "School supplies"
+      ],
+      "region": "Near east side, Indianapolis",
+      "county": "Marion County",
+      "address": "1518 E. Washington St., Suite 100, Indianapolis, IN 46201",
+      "phone": "317-410-8778",
+      "email": "info@listentoourfuture.com",
+      "url": "https://www.listentoourfuture.com/events",
+      "eligibility": "Students in Listen to Our Future programs or students referred by a school, afterschool program, or community partner. A referral does not guarantee supplies; inventory varies.",
+      "hours": "By referral and scheduled shopping day. No general walk-in hours are published; ask for the next available date.",
+      "languages": "English; ask about language help by phone or email.",
+      "privacy": "Ask a trusted teacher or counselor to submit the referral. Before sharing details, ask what information the form collects, who sees it, and whether a first name is enough.",
+      "access": "Referral + appointment",
+      "notes": "Backpacks, notebooks, books, and basic school supplies. The resource library is meant for year-round needs, not only back-to-school season.",
+      "lastChecked": "2026-12-12"
+    },
+    {
+      "id": "birthline",
+      "name": "Birthline",
+      "categories": [
+        "Baby items"
+      ],
+      "region": "Downtown Indianapolis",
+      "county": "Marion County",
+      "address": "1435 N. Illinois St., Xavier Building, 2nd Floor, Indianapolis, IN 46202",
+      "phone": "English 317-635-4808; Spanish 317-261-3387; main 317-236-1433",
+      "email": "birthline@archindy.org",
+      "url": "https://archindy.org/birthline",
+      "eligibility": "Pregnant parents and families with young children, with a referral from a caseworker, doctor's office, church, or nonprofit. Maternity clothing anytime; newborn layette from about 6 weeks before the due date; one layette every 3 months up to size 2T.",
+      "hours": "Office Monday-Wednesday, 10 a.m.-noon and 1-3 p.m.; pickup by appointment. Leave a voicemail on the client hotline; calls are returned Monday, Wednesday, and Friday.",
+      "languages": "English and Spanish client hotlines. Ask about other languages.",
+      "privacy": "A referral is required; ask the referring agency what it shares. Appointments are discreet, and a caseworker, family member, or friend can pick up for you. Enter through the Xavier Building's north front doors and tell the desk you have a Birthline appointment.",
+      "access": "Referral + appointment",
+      "notes": "Maternity clothing, layettes, baby essentials, and some equipment. Cribs and car seats are not accepted. No eligibility promises.",
+      "lastChecked": "2026-12-12"
+    },
+    {
+      "id": "mom-house",
+      "name": "MOM House (Maternity Outreach Ministry)",
+      "categories": [
+        "Baby items",
+        "Diapers"
+      ],
+      "region": "Far east Indianapolis",
+      "county": "Marion County",
+      "address": "1325 N. German Church Rd., Indianapolis, IN 46229. Yellow house south of Heather Hills Baptist Church.",
+      "phone": "317-891-2130",
+      "email": "",
+      "url": "https://heatherhills.org/mom-house/",
+      "eligibility": "Families struggling to meet the physical needs of pregnancy through the toddler years, including single-parent, foster, kinship, and financially stressed families. No income test is published; call to confirm.",
+      "hours": "Tuesday, 5:30-7 p.m.; Saturday, 9-11 a.m.",
+      "languages": "English; language help is not published. Call ahead.",
+      "privacy": "There is no online intake listed. Call before visiting, ask where to wait, and ask whether any name or address is recorded.",
+      "access": "Walk-in during posted hours",
+      "notes": "Gently used clothing sizes 0-6x, diapers, wipes, toys, books, and some infant and toddler items. Stock is donation-based.",
+      "lastChecked": "2026-12-12"
+    },
+    {
+      "id": "swaddling-clothes",
+      "name": "Swaddling Clothes Indianapolis",
+      "categories": [
+        "Baby items"
+      ],
+      "region": "South Indianapolis",
+      "county": "Marion County",
+      "address": "St. Paul's Lutheran Church, 3932 MiCasa Ave., Indianapolis, IN 46237",
+      "phone": "317-787-4464",
+      "email": "indianapolis@swaddlingclothes.org",
+      "url": "https://swaddlingclothes.org/locations/indianapolis/",
+      "eligibility": "Families in need of infant and toddler clothing. No income test or referral requirement is published; call the church before visiting.",
+      "hours": "First Saturday of each month, 9 a.m.-noon.",
+      "languages": "English; ask about language help when you call.",
+      "privacy": "Call first to ask whether any ID or information is requested. There is no online intake listed; use the church entrance and ask for Swaddling Clothes.",
+      "access": "Walk-in; call first",
+      "notes": "New and very gently used clothing for infants and toddlers. This is a clothing-focused ministry.",
+      "lastChecked": "2026-12-12"
+    },
+    {
+      "id": "lambswear",
+      "name": "Lambswear",
+      "categories": [
+        "Baby items"
+      ],
+      "region": "Indianapolis area and surrounding counties",
+      "county": "Central Indiana",
+      "address": "No fixed storefront. Orders are packed for pickup at public locations shared after you order.",
+      "phone": "",
+      "email": "info@lambswear.org",
+      "url": "https://www.lambswear.org/get-clothing",
+      "eligibility": "Families in the Indianapolis area with children wearing preemie through 14/16 youth. No ID is required, and anyone can pick up your order. Two orders per year.",
+      "hours": "Order online anytime. Pickup is by arrangement at a public location; the order form is English only.",
+      "languages": "English only for the order form; email to ask whether other help is available.",
+      "privacy": "No ID is required. You may name another person to pick up. Use an email you can access safely and ask how long order information is kept.",
+      "access": "Online order + public pickup",
+      "notes": "Gently used shirts, pants, pajamas, coats, shoes, new underwear and socks. No diapers or home delivery.",
+      "lastChecked": "2026-12-12"
+    }
+  ]
+}
